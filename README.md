@@ -12,9 +12,10 @@
 
 ---
 
-### 🚀 Featured Project
+### 🚀 Featured Projects
 
-- **[🔃 ComfyUI-LiveDev](https://github.com/technokeys-ai/ComfyUI-LiveDev)** — A comprehensive development toolkit & workflow power-suite for ComfyUI: live custom-node reloading, visual Workflow Gallery, magnetic alignment guides, Visual Fold, 12 wire routing styles & 24 visual effects, dependency rollback, and Smart Auto-Fix.
+- ⚡ [**TechnoZip**](https://github.com/technokeys-ai/TechnoZip) — A Rust + Tauri v2 high-speed cross-platform archive & compression studio featuring multi-threaded Zstandard 1.6, built-in 7-Zip & UnRAR, LZ4, Brotli, Quick Preview, Live Speed & Benchmark charts, 6 Dual-Mode themes, 8 languages (RTL Arabic), and a smart Windows Explorer context menu.
+- 🔄 [**ComfyUI-LiveDev**](https://github.com/technokeys-ai/ComfyUI-LiveDev) — A comprehensive development toolkit & workflow power-suite for ComfyUI: live custom-node reloading, visual Workflow Gallery, magnetic alignment guides, Visual Fold, 12 wire routing styles & 24 visual effects, dependency rollback, and Smart Auto-Fix.
 
 ### 🛠️ Open-Source Contributions
 
