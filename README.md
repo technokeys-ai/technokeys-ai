@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Mohammad (TechnoKeys)</h1>
 
 <p align="center">
-  <strong>Open-Source Developer · ComfyUI Tooling · Creative Desktop Apps & Developer Workflows</strong>
+  <strong>Open-Source Developer · Rust & Tauri v2 Desktop Apps · ComfyUI Tooling & Developer Workflows</strong>
 </p>
 
 <p align="center">
@@ -14,6 +14,7 @@
 
 ### 🚀 Featured Projects
 
+- ⬇️ [**KeyFlow**](https://github.com/technokeys-ai/KeyFlow) — A 100% Rust + Tauri v2 next-generation cross-platform download manager featuring 32-thread dynamic work-stealing acceleration, SQLite WAL crash recovery, Smart Media Pro Inspector (YouTube/TikTok/Social 8K/4K, real `.srt` subtitles, embedded/split chapters, trim clip, SponsorBlock), floating Live Network Speed Pill (`Alt+S`), built-in ad-free Speed Test, IDM-style Scheduler & Queues with 10 automation actions, 6 themes, 25 languages (RTL Arabic), universal Chromium & Firefox browser extensions, and a custom Zstd Windows Studio installer.
 - ⚡ [**TechnoZip**](https://github.com/technokeys-ai/TechnoZip) — A Rust + Tauri v2 high-speed cross-platform archive & compression studio featuring multi-threaded Zstandard 1.6, built-in 7-Zip & UnRAR, LZ4, Brotli, Quick Preview, Live Speed & Benchmark charts, 6 Dual-Mode themes, 8 languages (RTL Arabic), and a smart Windows Explorer context menu.
 - 🔄 [**ComfyUI-LiveDev**](https://github.com/technokeys-ai/ComfyUI-LiveDev) — A comprehensive development toolkit & workflow power-suite for ComfyUI: live custom-node reloading, visual Workflow Gallery, magnetic alignment guides, Visual Fold, 12 wire routing styles & 24 visual effects, dependency rollback, and Smart Auto-Fix.
 
@@ -23,10 +24,10 @@
 
 ### 💻 Tech & Focus Areas
 
-`Python` · `JavaScript / UI Tooling` · `ComfyUI Extensions` · `Rust` · `Desktop Creative Apps` · `Developer Productivity`
+`Rust` · `Tauri v2` · `TypeScript` · `Python` · `JavaScript / UI Tooling` · `ComfyUI Extensions` · `Desktop Creative Apps` · `Developer Productivity`
 
 ### ❤️ Support & Custom Work
 
 If my tools or open-source contributions save you time, consider supporting ongoing development via **[GitHub Sponsors](https://github.com/sponsors/technokeys-ai)**.
 
-Available for custom **ComfyUI nodes**, workflow automation, and tailored software tools — feel free to reach out via [email](mailto:general-246@live.com) or GitHub!
+Available for custom **Rust/Tauri desktop apps**, **ComfyUI nodes**, workflow automation, and tailored software tools — feel free to reach out via [email](mailto:general-246@live.com) or GitHub!
